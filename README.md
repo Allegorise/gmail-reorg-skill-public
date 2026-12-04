@@ -1,4 +1,6 @@
-# Gmail Inbox Sorting Skill
+# InboxTriage
+
+**Triage your Gmail into stable categories — and keep it that way.**
 
 A portable **skill for an AI agent** (Claude / ChatGPT / Grok) that sorts a Gmail inbox into
 stable categories by explicit rules — separating important mail from marketing, security noise

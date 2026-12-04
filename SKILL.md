@@ -1,12 +1,12 @@
 ---
-name: gmail-inbox-sorting
-description: Sorts a Gmail inbox into categories 1–7 by explicit rules — sender lists, keywords, priority, and a safety guard for urgent mail. Safe, batched, no data loss.
+name: inbox-triage
+description: InboxTriage — sorts a Gmail inbox into categories 1–7 by explicit rules — sender lists, keywords, priority, and a safety guard for urgent mail. Safe, batched, no data loss.
 version: 1.0
 audience: any agent (Claude / ChatGPT / Grok) with Gmail API access to the mailbox
 language: en
 ---
 
-# Skill: Sort Gmail into categories
+# InboxTriage — sort Gmail into categories
 
 This skill holds **ready-to-apply rules**. An agent uses them to file both incoming and existing
 mail into labels 1–7. For general methodology and context see `BACKGROUND.md`.
