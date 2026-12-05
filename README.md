@@ -101,6 +101,10 @@ Three ways to handle it:
   dedup periodically or use mutually-exclusive Multiple Inboxes section queries.
 - Sender lists grow as the user flags mail (every flag becomes a new rule).
 
+## License
+
+MIT — Copyright (c) 2026 Pavla Novotná (Allegorise). See [LICENSE](LICENSE).
+
 ---
 *Personal tool. The rules are tailored to one specific mailbox; for another mailbox, swap in your
 own sender lists and whitelist.*
